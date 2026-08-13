@@ -37,7 +37,6 @@ CREATE DATABASE estados_cidades;
 
 ### 3. Configure o ambiente
 
-O arquivo `.env` contém configurações locais, incluindo as credenciais do banco de dados, e não deve ser enviado ao GitHub.
 
 Ao clonar o projeto pela primeira vez, copie o arquivo de exemplo:
 
