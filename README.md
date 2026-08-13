@@ -21,7 +21,7 @@ Projeto desenvolvido para o desafio de estágio em Node.js. A ideia é simples: 
 - Node.js instalado
 - MySQL em execução
 
-### 1. Instale as dependências
+### 1. Abre o terminal na pasta do projeto e nstale as dependências
 
 ```bash
 npm install
