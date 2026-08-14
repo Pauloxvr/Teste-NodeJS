@@ -162,9 +162,9 @@ Usei uma estrutura em camadas. As rotas encaminham a requisição, os controller
 
 ### Quais dificuldades encontrei?
 
-O principal ponto foi combinar soft delete com as regras de unicidade. Por exemplo, uma cidade excluída não deve aparecer na listagem nem impedir que uma nova cidade com o mesmo nome seja criada depois.
+O principal ponto regras de unicidade. Por exemplo, uma cidade excluída não deve aparecer na listagem nem impedir que uma nova cidade com o mesmo nome seja criada depois.
 
-Também foi preciso ter atenção à ordem das rotas e à compatibilidade das consultas com MySQL, principalmente na busca por título parcial.
+Também foi preciso ter atenção à ordem das rotas e à compatibilidade das consultas com MySQL.
 
 ### O que eu faria diferente com mais tempo?
 
